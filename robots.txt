@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kpgvacationvillas2025-lgtm.github.io/tm-villa-handover-koh-phangan/sitemap.xml
